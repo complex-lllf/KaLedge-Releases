@@ -219,7 +219,33 @@ my-pack.kaledge.zip
 
 ---
 
-## 六、导入冲突处理与快速上手
+## 六、跨包引用内置卡片（前置依赖 / 关联卡片 / 题目绑定）
+
+**支持！** 自定义扩展包中的知识卡片与题目可以直接引用**内置知识库或其他已启用扩展包**中的卡片 ID：
+
+- **知识卡片前置依赖 (`prerequisiteIds`)**：可填入内置卡片 ID（例如 `"math_g8_pythagorean"`）或同包卡片 ID，详情页「前置依赖」会自动解析并支持一键跳转与 AI 诊断上下文注入。
+- **知识卡片关联卡片 (`relatedIds`)**：同理，支持跨包双向跳转。
+- **题库绑定知识点 (`relatedCardIds`)**：自定义题库中的题目可直接关联内置知识卡片 ID，在内置卡片详情页的「关联题目」索引中会自动显示该自定义题目！
+
+### 如何获取内置卡片 ID
+1. 在 KaLedge 应用内打开任意内置知识卡片，点击顶部操作栏的 **「复制 ID」** 按钮即可一键复制其精确 ID。
+2. 应用内 **新建/编辑卡片** 页面也已内置 **「前置依赖卡片 ID / 关联卡片 ID」** 搜索选择器，可直接搜索勾选内置卡片。
+
+### 常见内置卡片 ID 示例
+- 勾股定理：`math_g8_pythagorean`
+- 一元二次方程求根公式与韦达定理：`math_g9_quadratic_equation`
+- 二次函数图像与性质：`math_g9_quadratic_function`
+- 基本不等式：`math_g10_basic_inequality`
+- 等差与等比数列：`math_g11_arithmetic_sequence`
+- 导数求导法则：`math_g11_derivative_rules`
+- 平抛运动与万有引力：`phys_g10_projectile_circular`
+- 欧姆定律与电功率：`phys_g9_ohms_power`
+- 洛伦兹力与法拉第电磁感应：`phys_g11_em_induction`
+- 英语五大基本句型：`en_p5_ext_five_sentence_patterns`
+
+---
+
+## 七、导入冲突处理与快速上手
 
 1. 在 KaLedge 应用内进入 **扩展包 → 导出标准模板**，即可一键导出官方自带的 `kaledge_sample_japanese.kaledge.zip`（同时包含自定义学科、卡片与关联题库），解压修改后重新压缩为 `.zip` 即可导入。
 2. 当导入的卡片或题目 ID 与已有条目冲突时，应用提供三种策略：
