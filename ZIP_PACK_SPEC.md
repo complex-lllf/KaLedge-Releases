@@ -260,25 +260,25 @@ my-pack.kaledge.zip
 
 ## 八、内置知识卡片 ID 完整目录（自动同步）
 
-> 当前版本：`v0.7.0`（构建号 `0.7.0+7`） · 内置知识卡片共 **921** 张 · 内置题库共 **545** 道。
+> 当前版本：`v0.8.0`（构建号 `0.8.0+8`） · 内置知识卡片共 **1207** 张 · 内置题库共 **665** 道。
 > 本节由 `tools/sync_pack_spec_catalog.py` 自动生成；自定义扩展包中的 `prerequisiteIds`、`relatedIds` 与 `relatedCardIds` 可直接引用下表任意卡片 ID（建议使用浏览器 `Ctrl+F` 搜索标题或学科）。
 
 ### 学科统计
 | 学科 ID | 学科名称 | 卡片数量 |
 | --- | --- | ---: |
-| `math` | 数学 | 203 |
-| `chinese` | 语文 | 122 |
-| `english` | 英语 | 102 |
-| `physics` | 物理 | 118 |
-| `chemistry` | 化学 | 89 |
-| `biology` | 生物 | 85 |
-| `history` | 历史 | 75 |
-| `politics` | 道法 / 政治 | 51 |
-| `geography` | 地理 | 62 |
+| `math` | 数学 | 245 |
+| `chinese` | 语文 | 150 |
+| `english` | 英语 | 122 |
+| `physics` | 物理 | 154 |
+| `chemistry` | 化学 | 113 |
+| `biology` | 生物 | 118 |
+| `history` | 历史 | 110 |
+| `politics` | 道法 / 政治 | 92 |
+| `geography` | 地理 | 89 |
 | `science` | 小学科学 | 14 |
 
 <details>
-<summary><strong>数学（<code>math</code>）— 203 张卡片</strong></summary>
+<summary><strong>数学（<code>math</code>）— 245 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -350,17 +350,27 @@ my-pack.kaledge.zip
 | `p7_jm_04` | 一元一次方程整数解与同解问题 | 七年级 | `junior_math_algebra` | 课内 |
 | `p7_jm_05` | 二元一次方程组消元与整体加减法 | 七年级 | `junior_math_algebra` | 课内 |
 | `p7_jm_06` | 一元一次不等式性质与数轴解集画法 | 七年级 | `junior_math_algebra` | 课内 |
+| `p8_j7m_01` | 有理数混合运算符号与乘方 (-2)² vs -2² | 七年级 | `junior_math_algebra` | 课内 |
+| `p8_j7m_02` | 绝对值几何意义：\|x-a\| + \|x-b\| 最小值 | 七年级 | `junior_math_algebra` | 拓展 |
+| `p8_j7m_03` | 科学记数法与精确度（万/亿/有效位数） | 七年级 | `junior_math_algebra` | 课内 |
+| `p8_j7m_06` | 实数估值、平方根 vs 算术平方根陷阱 | 七年级 | `junior_math_algebra` | 课内 |
 | `p7_jm_08` | 平面直角坐标系：象限符号、平移与坐标轴距离 | 七年级 | `junior_math_functions` | 课内 |
 | `math_g7_angles_complement` | 余角、补角与对顶角性质及方位角 | 七年级 | `junior_math_geometry` | 课内 |
 | `math_g7_coordinate_symmetry` | 平面直角坐标系象限符号与对称/平移规律（含图解） | 七年级 | `junior_math_geometry` | 课内 |
 | `math_g7_parallel_lines_angles` | 平行线性质判定与高频拐点模型（猪蹄·铅笔·鹰嘴） | 七年级 | `junior_math_geometry` | 课内 |
 | `p7_jm_07` | 相交线：对顶角、邻补角与点到直线距离 | 七年级 | `junior_math_geometry` | 课内 |
+| `p8_j7m_04` | 线段与角“双解”分类讨论（无图几何题） | 七年级 | `junior_math_geometry` | 课内 |
+| `p8_j7m_05` | 平行线“拐点模型”：猪蹄/铅笔头/鹰嘴模型 | 七年级 | `junior_math_geometry` | 课内 |
 | `math_g7_polynomial_division_ext` | 多项式长除法与余式定理/因式定理（竞赛拓展） | 七年级 | `junior_math_stats_ext` | 拓展 |
 | `p6_ext_math_euler_graph` | 图论入门：欧拉一笔画定理与多面体欧拉公式 V - E + F = 2 | 七年级 | `junior_math_stats_ext` | 拓展 |
 | `p6_ext_math_pigeonhole` | 鸽巢原理（抽屉原理）与最不利原则 | 七年级 | `junior_math_stats_ext` | 拓展 |
 | `math_g8_rational_equations` | 分式化简求值与分式方程增根/无解的本质区别 | 八年级 | `junior_math_algebra` | 课内 |
 | `p6_ext_math_euclidean_gcd` | 辗转相除法（欧几里得算法）与裴蜀定理 | 八年级 | `junior_math_algebra` | 拓展 |
+| `p8_j8m_04` | 因式分解“一提二套三十字”与彻底分解 | 八年级 | `junior_math_algebra` | 课内 |
+| `p8_j8m_05` | 分式方程增根 vs 无解的本质区别 | 八年级 | `junior_math_algebra` | 课内 |
+| `p8_j8m_06` | 二次根式化简：√(a²)=\|a\| 与分母有理化 | 八年级 | `junior_math_algebra` | 课内 |
 | `math_g8_linear_inverse_func` | 一次函数 k, b 象限规律与反比例函数 k 的几何意义 | 八年级 | `junior_math_functions` | 课内 |
+| `p8_j8m_07` | 一次函数 k, b 几何意义与与不等式/方程组交点 | 八年级 | `junior_math_functions` | 课内 |
 | `math_g8_congruent_triangles` | 全等三角形与相似三角形判定及射影定理 | 八年级 | `junior_math_geometry` | 课内 |
 | `math_g8_isosceles_bisector` | 等腰三角形“三线合一”、垂直平分线与角平分线 | 八年级 | `junior_math_geometry` | 课内 |
 | `math_g8_pythagorean` | 勾股定理（毕达哥拉斯定理）与逆定理 | 八年级 | `junior_math_geometry` | 课内 |
@@ -372,6 +382,10 @@ my-pack.kaledge.zip
 | `p7_jm_10` | 将军饮马最短路径六大变式 | 八年级 | `junior_math_geometry` | 课内 |
 | `p7_jm_11` | 垂直平分线与角平分线双垂模型 | 八年级 | `junior_math_geometry` | 课内 |
 | `p7_jm_12` | 矩形、菱形、正方形对角线性质全景对比 | 八年级 | `junior_math_geometry` | 课内 |
+| `p8_j8m_01` | 全等三角形判定选型与 HL 斜边直角边陷阱 | 八年级 | `junior_math_geometry` | 课内 |
+| `p8_j8m_02` | 角平分线与垂直平分线性质+辅助线构造 | 八年级 | `junior_math_geometry` | 课内 |
+| `p8_j8m_03` | 将军饮马最短路径模型（对称点法） | 八年级 | `junior_math_geometry` | 拓展 |
+| `p8_j8m_08` | 特殊平行四边形判定与“中点四边形”定理 | 八年级 | `junior_math_geometry` | 课内 |
 | `math_g8_general_horse_ext` | 将军饮马最短路径、胡不归与费马点模型（含图解·竞赛拓展） | 八年级 | `junior_math_stats_ext` | 拓展 |
 | `math_g8_heron_formula_ext` | 海伦公式与秦九韶三斜求积术（课外拓展） | 八年级 | `junior_math_stats_ext` | 拓展 |
 | `math_g8_variance_outliers` | 中位数、众数与加权平均数在决策中的应用 | 八年级 | `junior_math_stats_ext` | 课内 |
@@ -379,8 +393,11 @@ my-pack.kaledge.zip
 | `math_g9_quadratic_equation` | 一元二次方程求根公式与韦达定理 | 九年级 | `junior_math_algebra` | 课内 |
 | `math_g9_quadratic_word_models` | 一元二次方程四大应用模型（增长率 · 握手/比赛 · 面积 · 利润） | 九年级 | `junior_math_algebra` | 课内 |
 | `math_g9_root_distribution_ext` | 一元二次方程根的分布（数形结合四看判据·拓展） | 九年级 | `junior_math_algebra` | 拓展 |
+| `p8_j9m_02` | 韦达定理对称代数式变形清单 | 九年级 | `junior_math_algebra` | 课内 |
 | `math_g9_quadratic_function` | 二次函数图像、三种解析式与平移最值 | 九年级 | `junior_math_functions` | 课内 |
 | `p7_jm_18` | 二次函数三种解析式灵活选用 | 九年级 | `junior_math_functions` | 课内 |
+| `p8_j9m_01` | 二次函数平移、“左加右减”与区间最值 | 九年级 | `junior_math_functions` | 课内 |
+| `p8_j9m_05` | 反比例函数 k 的几何意义（面积不变性） | 九年级 | `junior_math_functions` | 课内 |
 | `math_g9_circle_positions` | 直线与圆、圆与圆的位置关系及切线判定（含图解） | 九年级 | `junior_math_geometry` | 课内 |
 | `math_g9_circle_theorems` | 圆的核心定理组与圆幂定理（含拓展） | 九年级 | `junior_math_geometry` | 课内 |
 | `math_g9_homothety_polygon` | 位似图形变换与正多边形外接圆/内切圆 | 九年级 | `junior_math_geometry` | 课内 |
@@ -395,6 +412,9 @@ my-pack.kaledge.zip
 | `p7_jm_17` | 解直角三角形：仰角、俯角、方向角与坡度 i | 九年级 | `junior_math_geometry` | 课内 |
 | `p7_jm_19` | 初中几何隐圆模型与定弦定角最值 | 九年级 | `junior_math_geometry` | 课内 |
 | `p7_jm_20` | 胡不归与阿氏圆最值模型入门 | 九年级 | `junior_math_geometry` | 课内 |
+| `p8_j9m_03` | 圆中辅助线四大铁律与垂径定理双解 | 九年级 | `junior_math_geometry` | 课内 |
+| `p8_j9m_04` | 相似三角形五大基本模型（A字/8字/子母/一线三等角） | 九年级 | `junior_math_geometry` | 课内 |
+| `p8_j9m_06` | 锐角三角函数坡度/坡比与仰角俯角建模 | 九年级 | `junior_math_geometry` | 课内 |
 | `math_g9_apollonius_junior_ext` | 初中阿波罗尼斯圆（PA / PB = k）构造与最值（竞赛拓展） | 九年级 | `junior_math_stats_ext` | 拓展 |
 | `math_g9_stats_probability` | 平均数、中位数、众数、方差与古典概型树状图 | 九年级 | `junior_math_stats_ext` | 课内 |
 | `math_g10_basic_inequality` | 基本不等式链与柯西/琴生不等式（含竞赛拓展） | 高一 | `senior_math_func_calc` | 课内 |
@@ -413,6 +433,8 @@ my-pack.kaledge.zip
 | `p7_sm_04` | 基本不等式“1 的代换”与配凑法细节 | 高一 | `senior_math_func_calc` | 课内 |
 | `p7_sm_05` | 函数奇偶性与对称性/周期性推演 | 高一 | `senior_math_func_calc` | 课内 |
 | `p7_sm_06` | 指数与对数比大小：中间量与糖水不等式 | 高一 | `senior_math_func_calc` | 拓展 |
+| `p8_sm_01` | 全称量词与存在量词命题的否定 | 高一 | `senior_math_func_calc` | 课内 |
+| `p8_sm_02` | 函数的零点存在定理与二分法细节 | 高一 | `senior_math_func_calc` | 课内 |
 | `p6_ext_math_modular_arithmetic` | 同余模运算与费马小定理（整除与余数秒杀） | 高一 | `senior_math_prob_ext` | 拓展 |
 | `math_g10_solid_geometry_sphere` | 立体几何外接球、内切球与祖暅原理 | 高一 | `senior_math_seq_geo` | 课内 |
 | `math_g10_spatial_parallel_perp` | 空间点线面平行与垂直八大判定性质定理 | 高一 | `senior_math_seq_geo` | 课内 |
@@ -423,6 +445,10 @@ my-pack.kaledge.zip
 | `math_g10_trig_graph_shift` | 三角函数 y = A sin(ωx + φ) 图像平移与伸缩（含动画） | 高一 | `senior_math_trig_vec` | 课内 |
 | `math_g10_trig_identities` | 三角函数恒等变换、辅助角与单位圆动画 | 高一 | `senior_math_trig_vec` | 课内 |
 | `math_g10_vectors` | 平面与空间向量数量积、投影与极化恒等式 | 高一 | `senior_math_trig_vec` | 课内 |
+| `p8_sm_03` | 三角函数 ω 的取值范围（单调/零点/极值约束） | 高一 | `senior_math_trig_vec` | 课内 |
+| `p8_sm_04` | 辅助角公式与三角恒等变换“凑角”技巧 | 高一 | `senior_math_trig_vec` | 课内 |
+| `p8_sm_05` | 向量“奔驰定理”与三角形四心向量特征 | 高一 | `senior_math_trig_vec` | 拓展 |
+| `p8_sm_06` | 解三角形“多解判断”与周长/面积最值（余弦+基本不等式） | 高一 | `senior_math_trig_vec` | 课内 |
 | `math_g11_derivative_rules` | 导数求导法则、切线放缩与洛必达/泰勒拓展 | 高二 | `senior_math_func_calc` | 课内 |
 | `math_g11_binomial_max_assign` | 二项式展开系数最大项与赋值法求和 | 高二 | `senior_math_prob_ext` | 课内 |
 | `math_g11_complex_numbers` | 复数四则运算、共轭复数与复平面几何意义 | 高二 | `senior_math_prob_ext` | 课内 |
@@ -435,6 +461,8 @@ my-pack.kaledge.zip
 | `p6_core_math_combinatorics` | 排列组合高频策略：捆绑、插空、分组分配与隔板法 | 高二 | `senior_math_prob_ext` | 课内 |
 | `p6_ext_math_inclusion_exclusion` | 容斥原理（三元交并公式与欧拉函数直觉） | 高二 | `senior_math_prob_ext` | 拓展 |
 | `p7_sm_12` | 二项式定理：特定项系数与赋值法求和 | 高二 | `senior_math_prob_ext` | 课内 |
+| `p8_sm_13` | 排列组合：捆绑/插空/隔板法与涂色问题 | 高二 | `senior_math_prob_ext` | 课内 |
+| `p8_sm_14` | 错位排列数 D_n 与二项式整除余数问题 | 高二 | `senior_math_prob_ext` | 拓展 |
 | `math_g11_arithmetic_sequence` | 等差与等比数列通项、求和及裂项/错位相减 | 高二 | `senior_math_seq_geo` | 课内 |
 | `math_g11_circle_chord_polar` | 直线与圆切点弦方程、公切线与圆系方程（拓展） | 高二 | `senior_math_seq_geo` | 拓展 |
 | `math_g11_conic_ellipse` | 椭圆标准方程、离心率与焦点三角形 | 高二 | `senior_math_seq_geo` | 课内 |
@@ -450,6 +478,12 @@ my-pack.kaledge.zip
 | `p7_sm_09` | 椭圆与双曲线“点差法”中点弦斜率积 | 高二 | `senior_math_seq_geo` | 拓展 |
 | `p7_sm_10` | 数列求通项：累加法、累乘法与构造等比 | 高二 | `senior_math_seq_geo` | 课内 |
 | `p7_sm_11` | 数列求和：错位相减、裂项相消与奇偶并项 | 高二 | `senior_math_seq_geo` | 课内 |
+| `p8_sm_07` | 立体几何外接球四大模型（墙角/圆柱/正棱锥/对棱相等） | 高二 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_08` | 立体几何截面问题（平行公理+延长交线） | 高二 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_09` | 圆与直线：圆系方程、切线长与阿波罗尼斯圆 | 高二 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_10` | 椭圆/双曲线焦点三角形面积二级结论 | 高二 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_11` | 抛物线焦半径与焦点弦四大经典性质 | 高二 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_12` | 等差/等比数列性质与“片断和”二级结论 | 高二 | `senior_math_seq_geo` | 课内 |
 | `uni_math_characteristic_eq` | 特征方程法求解二阶线性递推数列 | 高二 | `senior_math_seq_geo` | 拓展 |
 | `math_g11_spatial_vector_angles` | 空间向量建系求异面直线角、线面角与二面角 | 高二 | `senior_math_trig_vec` | 课内 |
 | `p6_ext_math_complex_rotation` | 复平面乘法即“模长相乘、幅角相加”（秒解几何旋转） | 高二 | `senior_math_trig_vec` | 拓展 |
@@ -465,6 +499,10 @@ my-pack.kaledge.zip
 | `p7_sm_14` | 导数恒成立问题：参变分离与端点效应 | 高三 | `senior_math_func_calc` | 拓展 |
 | `p7_sm_15` | 导数同构思想：e^x 与 ln x 跨阶放缩与配对 | 高三 | `senior_math_func_calc` | 拓展 |
 | `p7_sm_16` | 导数零点问题：隐零点代换（设而不求） | 高三 | `senior_math_func_calc` | 拓展 |
+| `p8_sm_16` | 导数构造抽象函数 f(x) 与 f'(x) 配对模板 | 高三 | `senior_math_func_calc` | 拓展 |
+| `p8_sm_17` | 极值点偏移问题（对称构造法 & 对数均值不等式） | 高三 | `senior_math_func_calc` | 拓展 |
+| `p8_sm_18` | 对称双变量问题（比值换元法） | 高三 | `senior_math_func_calc` | 拓展 |
+| `p8_sm_22` | 导数切线公切线问题与两曲线距离最值 | 高三 | `senior_math_func_calc` | 课内 |
 | `uni_math_definite_integral` | 定积分与牛顿-莱布尼茨公式（曲边面积与物理变力做功） | 高三 | `senior_math_func_calc` | 拓展 |
 | `uni_math_jensen_inequality` | 琴生不等式（Jensen’s Inequality）与凹凸函数 | 高三 | `senior_math_func_calc` | 拓展 |
 | `uni_math_lagrange_multipliers` | 偏导数与拉格朗日乘数法（多元条件最值通杀） | 高三 | `senior_math_func_calc` | 拓展 |
@@ -479,17 +517,21 @@ my-pack.kaledge.zip
 | `p7_sm_17` | 全概率公式与贝叶斯公式（条件概率逆推） | 高三 | `senior_math_prob_ext` | 课内 |
 | `p7_sm_18` | 二项分布、超几何分布与正态分布细节 | 高三 | `senior_math_prob_ext` | 课内 |
 | `p7_sm_19` | 独立性检验（卡方 χ²）与线性回归残差 | 高三 | `senior_math_prob_ext` | 课内 |
+| `p8_sm_21` | 概率递推（马尔可夫链）求第 n 次概率 | 高三 | `senior_math_prob_ext` | 拓展 |
 | `uni_math_bayes_conditional` | 全概率公式与贝叶斯定理（条件概率逆向推理） | 高三 | `senior_math_prob_ext` | 拓展 |
 | `math_g12_conic_homogenization_ext` | 圆锥曲线平移齐次化与极点极线（高三压轴拓展） | 高三 | `senior_math_seq_geo` | 竞赛 |
 | `math_g12_inequality_proof_scaling` | 数列不等式放缩六大黄金模板（高三压轴拓展） | 高三 | `senior_math_seq_geo` | 竞赛 |
 | `math_g12_stereometry_section_ext` | 立体几何截面作图三大公理与动点轨迹（高三拓展） | 高三 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_19` | 圆锥曲线定点与定值问题“先猜后证/齐次化” | 高三 | `senior_math_seq_geo` | 拓展 |
+| `p8_sm_20` | 立体几何动态最值（展开图/轨迹/二面角函数） | 高三 | `senior_math_seq_geo` | 拓展 |
 | `math_g12_matrices_determinants_ext` | 二阶/三阶行列式与矩阵线性变换基础（强基拓展） | 高三 | `senior_math_trig_vec` | 竞赛 |
 | `p7_sm_20` | 极坐标参数方程互化与三角函数参数几何意义 | 高三 | `senior_math_trig_vec` | 拓展 |
+| `p8_sm_15` | 复数几何意义、共轭复数与模的运算性质 | 高三 | `senior_math_trig_vec` | 课内 |
 
 </details>
 
 <details>
-<summary><strong>语文（<code>chinese</code>）— 122 张卡片</strong></summary>
+<summary><strong>语文（<code>chinese</code>）— 150 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -521,6 +563,20 @@ my-pack.kaledge.zip
 | `cn_p5_ext_spoken_communication` | 中考口语交际：劝说·采访·辩论·开场白规范 | 七年级 | `junior_chinese_core` | 课内 |
 | `p7_jc_cn_01` | 七年级上册名著：《朝花夕拾》与《西游记》 | 七年级 | `junior_chinese_core` | 课内 |
 | `p7_jc_cn_02` | 七下名著：《骆驼祥子》与《海底两万里》 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_01` | 比喻、拟人、排比修辞作用答题模板 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_02` | 记叙文六要素与记叙顺序作用 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_03` | 人物描写五大方法及心理/细节描写作用 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_04` | 《论语》十二章核心文言实词与通假字 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_05` | 《世说新语》二则文言细节与敬谦辞 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_06` | 七年级古诗词鉴赏：借景抒情与思乡主题 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_07` | 词性识别：实词（名动形数代量）与虚词 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_08` | 短语结构五大类型（并列/偏正/动宾/后补/主谓） | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_09` | 《木兰诗》互文、对偶与详略安排 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_10` | 《陋室铭》《爱莲说》托物言志对比 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_11` | 名著导读：《朝花夕拾》与《西游记》高频考点 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_12` | 名著导读：《骆驼祥子》与《海底两万里》 | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_13` | 近义词辨析与“语境+搭配+感情色彩” | 七年级 | `junior_chinese_core` | 课内 |
+| `p8_j7z_14` | 记叙文标题含义与开头/结尾段作用 | 七年级 | `junior_chinese_core` | 课内 |
 | `chinese_g8_classical_pos_change` | 初中高频文言文词类活用四大类（名作动 · 使动 · 意动 · 名作状） | 八年级 | `junior_chinese_core` | 课内 |
 | `chinese_g8_reading_templates` | 初中现代文阅读与文言高频虚词精要 | 八年级 | `junior_chinese_core` | 课内 |
 | `cn_p5_ext_couplets_calligraphy` | 楹联撰写规则与汉字书法五体演变 | 八年级 | `junior_chinese_core` | 拓展 |
@@ -573,6 +629,10 @@ my-pack.kaledge.zip
 | `p7_sz_04` | 古代文化常识：纪年、官职升降与避讳礼制 | 高一 | `senior_chinese_core` | 课内 |
 | `p7_sz_05` | 古诗词鉴赏：“景情关系”六大手法辨析 | 高一 | `senior_chinese_core` | 课内 |
 | `p7_sz_06` | 小说/散文“叙述视角与人称作用”模板 | 高一 | `senior_chinese_core` | 课内 |
+| `p8_sz_01` | 《红楼梦》整本书阅读核心人物与结构线索 | 高一 | `senior_chinese_core` | 课内 |
+| `p8_sz_02` | 《乡土中国》核心概念群（差序格局/熟人社会） | 高一 | `senior_chinese_core` | 课内 |
+| `p8_sz_03` | 高考文言“高频虚词”18 词一词多义核心辨析（之/其/以/而） | 高一 | `senior_chinese_core` | 课内 |
+| `p8_sz_04` | 古诗词“用典”与“意象”密码速查表 | 高一 | `senior_chinese_core` | 课内 |
 | `chinese_g11_argument_essay_models` | 高考议论文四大高分结构（并列式 · 递进式 · 对照式 · 破立结合） | 高二 | `senior_chinese_core` | 课内 |
 | `chinese_g11_classical_grammar` | 高考 18 个文言虚词与四大特殊句式 | 高二 | `senior_chinese_core` | 课内 |
 | `chinese_g11_poetry_appreciation` | 古诗词鉴赏手法图谱与高考思辨议论文结构 | 高二 | `senior_chinese_core` | 课内 |
@@ -593,6 +653,11 @@ my-pack.kaledge.zip
 | `p7_sz_09` | 逻辑推理：充足/必要条件与三段论谬误 | 高二 | `senior_chinese_core` | 课内 |
 | `p7_sz_10` | 标点符号：破折号、冒号、引号与分号细则 | 高二 | `senior_chinese_core` | 课内 |
 | `p7_sz_11` | 补写句子与语句衔接六大原则 | 高二 | `senior_chinese_core` | 课内 |
+| `p8_sz_05` | 现代文论述“论证方法与论证结构”规范作答 | 高二 | `senior_chinese_core` | 课内 |
+| `p8_sz_06` | 古代文学常识：先秦至明清核心文体与流派 | 高二 | `senior_chinese_core` | 课内 |
+| `p8_sz_07` | 《论语》《孟子》《庄子》思想对比与高频金句 | 高二 | `senior_chinese_core` | 课内 |
+| `p8_sz_08` | 语言运用：修辞效果分析（比喻/借代/通感/顶真） | 高二 | `senior_chinese_core` | 课内 |
+| `p8_sz_09` | 语言运用：“原句 vs 改句”表达效果比较模板 | 高二 | `senior_chinese_core` | 课内 |
 | `uni_cn_philology_etymology` | 训诂学与古文字学入门：以形索义与因声求义（破译文言生词） | 高二 | `senior_chinese_core` | 拓展 |
 | `chinese_g12_cultural_commonsense` | 高考语文高频古代文化常识分类精要（科举·历法·称谓·礼制） | 高三 | `senior_chinese_core` | 课内 |
 | `chinese_g12_novel_prose_framework` | 高考文学类文本（小说·散文）高频作用题答题公式 | 高三 | `senior_chinese_core` | 课内 |
@@ -614,12 +679,17 @@ my-pack.kaledge.zip
 | `p7_sz_14` | 高考文言实词推断五大绝招 | 高三 | `senior_chinese_core` | 课内 |
 | `p7_sz_15` | 名篇名句“理解性默写”高频易错字清单 | 高三 | `senior_chinese_core` | 课内 |
 | `p7_sz_16` | 文学类阅读“环境描写与留白/标题”作用公式 | 高三 | `senior_chinese_core` | 课内 |
+| `p8_sz_10` | 新高考任务驱动型作文：拟题、开头与结尾技巧 | 高三 | `senior_chinese_core` | 课内 |
+| `p8_sz_11` | 散文“语言特色与风格”赏析六维度 | 高三 | `senior_chinese_core` | 课内 |
+| `p8_sz_12` | 古诗比较鉴赏（两首诗同题材异情/同情异法） | 高三 | `senior_chinese_core` | 课内 |
+| `p8_sz_13` | 压缩语段：新闻标题/一句话新闻/下定义 | 高三 | `senior_chinese_core` | 课内 |
+| `p8_sz_14` | 高考文言主观简答题：多点概括+忠于文本 | 高三 | `senior_chinese_core` | 课内 |
 | `uni_cn_narratology` | 叙事学核心工具：聚焦视角、叙事时间与“空白/召唤结构” | 高三 | `senior_chinese_core` | 拓展 |
 
 </details>
 
 <details>
-<summary><strong>英语（<code>english</code>）— 102 张卡片</strong></summary>
+<summary><strong>英语（<code>english</code>）— 122 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -651,6 +721,12 @@ my-pack.kaledge.zip
 | `p7_je_03` | 英语基数词、序数词、分数与小数表达 | 七年级 | `junior_english_core` | 课内 |
 | `p7_je_04` | 指示代词与反身代词高频固定搭配 | 七年级 | `junior_english_core` | 课内 |
 | `p7_je_13` | 频度副词位置规律与疑问词辨析 | 七年级 | `junior_english_core` | 课内 |
+| `p8_j7e_01` | 一般现在时三单动词变化与频度副词位置 | 七年级 | `junior_english_core` | 课内 |
+| `p8_j7e_02` | 可数 vs 不可数名词修饰词与量词搭配 | 七年级 | `junior_english_core` | 课内 |
+| `p8_j7e_03` | There be 句型“就近原则”与 have/has 辨析 | 七年级 | `junior_english_core` | 课内 |
+| `p8_j7e_04` | 现在进行时 vs 一般现在时及无进行时动词 | 七年级 | `junior_english_core` | 课内 |
+| `p8_j7e_05` | 一般过去时规则变化与高频不规则动词表 | 七年级 | `junior_english_core` | 课内 |
+| `p8_j7e_06` | 介词 in/on/at 时间与地点精准搭配 | 七年级 | `junior_english_core` | 课内 |
 | `en_p5_ext_linking_verbs` | 英语五大类系动词与主系表结构 | 八年级 | `junior_english_core` | 课内 |
 | `en_p5_jr_adverbial_clauses` | 九大状语从句与“主将从现”黄金法则 | 八年级 | `junior_english_core` | 课内 |
 | `en_p5_jr_infinitive_gerund` | 动词不定式 (to do) 与动名词 (doing) 高频搭配 | 八年级 | `junior_english_core` | 课内 |
@@ -691,6 +767,10 @@ my-pack.kaledge.zip
 | `p7_se_04` | 三大状语从句：时间/让步/结果连词陷阱 | 高一 | `senior_english_core` | 课内 |
 | `p7_se_05` | 强调句 It is/was…that… 与主语从句区分 | 高一 | `senior_english_core` | 课内 |
 | `p7_se_06` | 时态辨析：现在完成时 vs 一般过去时 vs 过去完成 | 高一 | `senior_english_core` | 课内 |
+| `p8_se_01` | 定语从句：whose 用法与非限制性 which vs as | 高一 | `senior_english_core` | 课内 |
+| `p8_se_02` | 情态动词表推测（must / can't / may / might）与过去推测 | 高一 | `senior_english_core` | 课内 |
+| `p8_se_03` | 动词不定式作主语/宾语/表语与省 to 的情形 | 高一 | `senior_english_core` | 课内 |
+| `p8_se_04` | 高频词义辨析：rise/raise, lie/lay, affect/effect | 高一 | `senior_english_core` | 课内 |
 | `en_p5_ext_comparison_multiples` | 英语倍数表达三大标准句型（读写高频） | 高二 | `senior_english_core` | 课内 |
 | `en_p5_ext_connectors_discourse` | 英语语篇逻辑衔接词全景（写作与阅读双杀） | 高二 | `senior_english_core` | 课内 |
 | `en_p5_ext_ellipsis_substitution` | 英语省略句与替代词（one / that / those / it）辨析 | 高二 | `senior_english_core` | 课内 |
@@ -710,6 +790,10 @@ my-pack.kaledge.zip
 | `p7_se_08` | 倒装句：部分倒装与完全倒装触发词清单 | 高二 | `senior_english_core` | 课内 |
 | `p7_se_09` | 独立主格结构与 with 复合结构 | 高二 | `senior_english_core` | 拓展 |
 | `p7_se_10` | 主谓一致：就近原则、就远原则与集体名词 | 高二 | `senior_english_core` | 课内 |
+| `p8_se_05` | 构词法：语法填空高频词性转换后缀清单 | 高二 | `senior_english_core` | 课内 |
+| `p8_se_06` | 被动语态主动表被动（sell well / be worth doing） | 高二 | `senior_english_core` | 课内 |
+| `p8_se_07` | 省略与替代：one / it / that / those 精准区分 | 高二 | `senior_english_core` | 课内 |
+| `p8_se_08` | 高频介词短语与固定动词搭配 15 组 | 高二 | `senior_english_core` | 课内 |
 | `en_p5_ext_grammar_filling_pipeline` | 高考语法填空“有提示词 vs 无提示词”十秒决策树 | 高三 | `senior_english_core` | 课内 |
 | `en_p5_sr_applied_writing` | 高考应用文高分框架：建议信·邀请信·演讲稿·报道 | 高三 | `senior_english_core` | 课内 |
 | `en_p5_sr_cloze_seven_five` | 高考完形填空与七选五语篇逻辑解锁 | 高三 | `senior_english_core` | 课内 |
@@ -723,13 +807,19 @@ my-pack.kaledge.zip
 | `p7_se_14` | 读后续写“微表情+动作链+主题升华”高分句式 | 高三 | `senior_english_core` | 课内 |
 | `p7_se_15` | 应用文写作：告知/建议/邀请/求助信框架 | 高三 | `senior_english_core` | 课内 |
 | `p7_se_16` | 长难句拆解：抓主谓宾、括号去修饰三步法 | 高三 | `senior_english_core` | 课内 |
+| `p8_se_09` | 阅读理解“主旨大意/标题选择”三排除法 | 高三 | `senior_english_core` | 课内 |
+| `p8_se_10` | 阅读理解“推理判断题”严禁过度推断 | 高三 | `senior_english_core` | 课内 |
+| `p8_se_11` | 阅读理解“词义猜测题”四线索破译生词 | 高三 | `senior_english_core` | 课内 |
+| `p8_se_12` | 语法填空“有提示词”三大分类决策树 | 高三 | `senior_english_core` | 课内 |
+| `p8_se_13` | 读后续写：环境烘托与主题收尾“双语金句库” | 高三 | `senior_english_core` | 课内 |
+| `p8_se_14` | 书面表达：书信/通知/演讲稿/报道四大文体差异 | 高三 | `senior_english_core` | 课内 |
 | `uni_en_discourse_cohesion` | 语篇衔接理论（Halliday & Hasan）与英语七选五/阅读降维 | 高三 | `senior_english_core` | 拓展 |
 | `uni_en_pragmatics_implicature` | 语用学与会话含义（Grice 合作原则）破解听力与阅读言外之意 | 高三 | `senior_english_core` | 拓展 |
 
 </details>
 
 <details>
-<summary><strong>物理（<code>physics</code>）— 118 张卡片</strong></summary>
+<summary><strong>物理（<code>physics</code>）— 154 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -749,6 +839,12 @@ my-pack.kaledge.zip
 | `p7_jp_11` | 浮力三大计算方法与密度计原理 | 八年级 | `junior_phys_mechanics` | 课内 |
 | `p7_jp_12` | 滑轮组绕线“奇动偶定”与绳端距离 | 八年级 | `junior_phys_mechanics` | 课内 |
 | `p7_jp_13` | 做功两必要条件与功率 P=Fv | 八年级 | `junior_phys_mechanics` | 课内 |
+| `p8_j8p_01` | 凸透镜成像动态规律与照相机/投影仪/放大镜 | 八年级 | `junior_phys_mechanics` | 课内 |
+| `p8_j8p_02` | 密度测量（天平+量筒）顺序引起的偏大/偏小误差 | 八年级 | `junior_phys_mechanics` | 课内 |
+| `p8_j8p_03` | 平衡力 vs 相互作用力（四同三反辨析） | 八年级 | `junior_phys_mechanics` | 课内 |
+| `p8_j8p_04` | 液体压强 p=ρgh 与固/液压力计算顺序 | 八年级 | `junior_phys_mechanics` | 课内 |
+| `p8_j8p_05` | 浮力三态（漂浮/悬浮/沉底）与阿基米德推论 | 八年级 | `junior_phys_mechanics` | 课内 |
+| `p8_j8p_06` | 滑轮组机械效率与影响因素（竖直/水平） | 八年级 | `junior_phys_mechanics` | 课内 |
 | `phys_g8_atm_bernoulli` | 大气压强、托里拆利实验与流体压强流速关系 | 八年级 | `junior_phys_mechanics` | 课内 |
 | `phys_g8_buoyancy_sink_float` | 物体浮沉条件（重力 vs 浮力 · 密度判别）与密度计 | 八年级 | `junior_phys_mechanics` | 课内 |
 | `phys_g8_heat_specific_capacity` | 比热容、热值与热机效率计算 | 八年级 | `junior_phys_mechanics` | 课内 |
@@ -761,6 +857,14 @@ my-pack.kaledge.zip
 | `p7_jp_16` | 伏安法测电阻 vs 测小灯泡电功率 | 九年级 | `junior_phys_em` | 课内 |
 | `p7_jp_17` | 电功与焦耳热：非纯电阻电路公式禁区 | 九年级 | `junior_phys_em` | 课内 |
 | `p7_jp_18` | 家庭电路安全用电、三孔插座与测电笔 | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_01` | 比热容实验与热量公式 Q=cmΔt 细节 | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_02` | 热机四冲程判断与效率计算公式 | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_03` | 串并联电路故障诊断（断路 vs 短路） | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_04` | 动态电路分析（滑动变阻器滑片移动） | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_05` | 额定功率 vs 实际功率与灯泡串并联亮度 | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_06` | 家庭电路安全用电、试电笔与跳闸原因 | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_07` | 三大电磁实验对比（奥斯特/电动机/发电机） | 九年级 | `junior_phys_em` | 课内 |
+| `p8_j9p_08` | 焦耳定律与非纯电阻用电器（电动机）计算 | 九年级 | `junior_phys_em` | 课内 |
 | `phys_g9_electromagnetism` | 电生磁、安培定则与电磁感应（电动机 vs 发电机） | 九年级 | `junior_phys_em` | 课内 |
 | `phys_g9_energy_nuclear` | 能源分类（可再生/不可再生）与核裂变/核聚变 | 九年级 | `junior_phys_em` | 课内 |
 | `phys_g9_home_circuit` | 家庭电路组成、安全用电与短路/过载保护 | 九年级 | `junior_phys_em` | 课内 |
@@ -771,6 +875,9 @@ my-pack.kaledge.zip
 | `p6_core_phys_block_plank` | 板块模型：临界滑动条件与相对运动方程 | 高一 | `senior_phys_energy_mom` | 课内 |
 | `p6_core_phys_vehicle_start` | 机车启动两种方式：恒定功率与恒定加速度 | 高一 | `senior_phys_energy_mom` | 课内 |
 | `p6_ext_phys_bernoulli` | 伯努利方程与飞机升力、文丘里管及虹吸现象 | 高一 | `senior_phys_energy_mom` | 拓展 |
+| `p8_sp_04` | 天体运动：黄金代换、同步卫星与变轨分析 | 高一 | `senior_phys_energy_mom` | 课内 |
+| `p8_sp_05` | 机车启动两种模式（恒定功率 vs 恒定加速度） | 高一 | `senior_phys_energy_mom` | 课内 |
+| `p8_sp_06` | 功能关系与机械能守恒判定陷阱 | 高一 | `senior_phys_energy_mom` | 课内 |
 | `phys_g10_friction_heat_conveyor` | 功能关系、一对滑动摩擦力生热与传送带/板块模型 | 高一 | `senior_phys_energy_mom` | 课内 |
 | `phys_g10_vehicle_startup` | 机车启动两种方式（恒定功率 vs 恒定加速度）（含图解） | 高一 | `senior_phys_energy_mom` | 课内 |
 | `phys_g10_work_energy` | 动能定理、机械能守恒与动量守恒弹性碰撞 | 高一 | `senior_phys_energy_mom` | 课内 |
@@ -785,6 +892,10 @@ my-pack.kaledge.zip
 | `p7_sp_04` | 传送带模型：共速转折与划痕相对位移 | 高一 | `senior_phys_mechanics` | 拓展 |
 | `p7_sp_05` | 平抛运动推论：速度偏角与位移偏角二倍正切 | 高一 | `senior_phys_mechanics` | 课内 |
 | `p7_sp_06` | 竖直圆周运动临界：轻绳 vs 轻杆/管道 | 高一 | `senior_phys_mechanics` | 课内 |
+| `p8_sp_01` | 受力分析三力平衡：动态三角形与相似三角形 | 高一 | `senior_phys_mechanics` | 课内 |
+| `p8_sp_02` | 探究牛顿第二定律（a-F 与 a-1/m）实验误差 | 高一 | `senior_phys_mechanics` | 课内 |
+| `p8_sp_03` | 斜面/板块模型（叠放滑块相对滑动临界） | 高一 | `senior_phys_mechanics` | 拓展 |
+| `p8_sp_07` | 曲线运动“小船渡河”与“绳/杆端关联速度” | 高一 | `senior_phys_mechanics` | 课内 |
 | `phys_g10_circular_critical` | 竖直平面圆周运动最高点绳/轨道模型 vs 轻杆/管道模型临界条件 | 高一 | `senior_phys_mechanics` | 课内 |
 | `phys_g10_force_parallelogram` | 力的合成与分解（平行四边形定则与动态平衡） | 高一 | `senior_phys_mechanics` | 课内 |
 | `phys_g10_hookes_springs` | 胡克定律与弹簧串并联等效劲度系数（含图解） | 高一 | `senior_phys_mechanics` | 课内 |
@@ -806,6 +917,14 @@ my-pack.kaledge.zip
 | `p7_sp_09` | 电磁感应双杆模型：等距/不等距与动量守恒 | 高二 | `senior_phys_em` | 拓展 |
 | `p7_sp_10` | 交流电四值使用规范（瞬时/最大/有效/平均） | 高二 | `senior_phys_em` | 课内 |
 | `p7_sp_11` | 电学实验：分压/限流接法与内外接法口诀 | 高二 | `senior_phys_em` | 课内 |
+| `p8_sp_08` | 静电平衡导体、等势面与电场线三大图像 | 高二 | `senior_phys_em` | 课内 |
+| `p8_sp_09` | 平行板电容器动态分析（连电源 vs 断电源） | 高二 | `senior_phys_em` | 课内 |
+| `p8_sp_10` | 带电粒子在匀强电场中类平抛与示波器偏转 | 高二 | `senior_phys_em` | 课内 |
+| `p8_sp_11` | 闭合电路动态分析“串反并同”与电源输出功率 | 高二 | `senior_phys_em` | 课内 |
+| `p8_sp_12` | 电磁感应单棒切割（接电阻/电容/电源）对比 | 高二 | `senior_phys_em` | 拓展 |
+| `p8_sp_13` | 自感（断电闪亮条件）与涡流/电磁阻尼 | 高二 | `senior_phys_em` | 课内 |
+| `p8_sp_14` | 理想变压器原副线圈含电阻/多副线圈计算 | 高二 | `senior_phys_em` | 拓展 |
+| `p8_sp_15` | 远距离输电损耗公式与变压器级联分析 | 高二 | `senior_phys_em` | 课内 |
 | `phys_g11_ac_power_transmission` | 交变电流四值（瞬时·最大·有效·平均）与远距离输电 | 高二 | `senior_phys_em` | 课内 |
 | `phys_g11_ampere_wire_interaction` | 安培力 F = BIL 与两平行通电导线相互作用 | 高二 | `senior_phys_em` | 课内 |
 | `phys_g11_closed_circuit_ohm` | 静电场、闭合电路欧姆定律与最大输出功率 | 高二 | `senior_phys_em` | 课内 |
@@ -831,11 +950,14 @@ my-pack.kaledge.zip
 | `phys_g11_optics_wave_refraction` | 光的折射全反射、双缝干涉与理想气体方程 | 高二 | `senior_phys_modern` | 课内 |
 | `p6_core_phys_ac_transformer` | 交变电流“四值”与理想变压器动态分析 | 高三 | `senior_phys_em` | 课内 |
 | `p6_core_phys_power_transmission` | 远距离高压输电与线损功率计算 | 高三 | `senior_phys_em` | 课内 |
+| `p8_sp_21` | 电磁学实验：半偏法测表头内阻 & 多用电表欧姆档 | 高三 | `senior_phys_em` | 课内 |
 | `phys_g12_instruments_reading` | 高中物理实验精密仪器读数（游标卡尺·螺旋测微器·多用电表） | 高三 | `senior_phys_em` | 课内 |
 | `uni_phys_micro_element_ode` | 微元法与一阶微分方程建模（电磁感应单棒与空气阻力） | 高三 | `senior_phys_em` | 拓展 |
 | `p7_sp_19` | 动量守恒：人船模型与反冲位移比 | 高三 | `senior_phys_energy_mom` | 课内 |
 | `p7_sp_20` | 碰撞分类与“弹性正碰”秒杀公式 | 高三 | `senior_phys_energy_mom` | 课内 |
+| `p8_sp_20` | 动量定理求解流体冲击力（水柱/风力/弹幕） | 高三 | `senior_phys_energy_mom` | 课内 |
 | `phys_g12_rocket_fluid_momentum_ext` | 微元法动量定理：流体冲击力与火箭反冲方程（竞赛拓展） | 高三 | `senior_phys_energy_mom` | 竞赛 |
+| `p8_sp_22` | 弹簧模型与“瞬间加速度突变”规律 | 高三 | `senior_phys_mechanics` | 课内 |
 | `p6_core_phys_bohr_nuclear` | 氢原子能级跃迁与四大核反应方程 | 高三 | `senior_phys_modern` | 课内 |
 | `p6_core_phys_photoelectric` | 光电效应方程、遏止电压与波粒二象性 | 高三 | `senior_phys_modern` | 课内 |
 | `p6_ext_phys_relativity_gps` | 狭义相对论时间膨胀、质能关系与北斗/GPS 校时 | 高三 | `senior_phys_modern` | 拓展 |
@@ -846,6 +968,10 @@ my-pack.kaledge.zip
 | `p7_sp_16` | 玻尔原子能级跃迁与电离条件 | 高三 | `senior_phys_modern` | 课内 |
 | `p7_sp_17` | 核反应方程、质量亏损与比结合能 | 高三 | `senior_phys_modern` | 课内 |
 | `p7_sp_18` | 光学：全反射临界角与平行玻璃砖侧移 | 高三 | `senior_phys_modern` | 课内 |
+| `p8_sp_16` | 简谐运动：单摆周期公式与秒摆/失重等效 g | 高三 | `senior_phys_modern` | 课内 |
+| `p8_sp_17` | 双缝干涉测波长实验与薄膜干涉（肥皂膜/牛顿环） | 高三 | `senior_phys_modern` | 课内 |
+| `p8_sp_18` | 分子动理论：油膜法测分子直径与分子力/势能曲线 | 高三 | `senior_phys_modern` | 课内 |
+| `p8_sp_19` | 黑体辐射、德布罗意波与动量守恒反冲火箭 | 高三 | `senior_phys_modern` | 拓展 |
 | `phys_g12_compton_debroglie_ext` | 康普顿散射、光电管饱和光电流与不确定性关系（拓展） | 高三 | `senior_phys_modern` | 拓展 |
 | `phys_g12_kinetic_gas_thermo2` | 分子动理论、布朗运动与热力学第二定律 | 高三 | `senior_phys_modern` | 课内 |
 | `phys_g12_maxwell_polarization` | 麦克斯韦电磁场理论、光的偏振与激光特性 | 高三 | `senior_phys_modern` | 课内 |
@@ -855,7 +981,7 @@ my-pack.kaledge.zip
 </details>
 
 <details>
-<summary><strong>化学（<code>chemistry</code>）— 89 张卡片</strong></summary>
+<summary><strong>化学（<code>chemistry</code>）— 113 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -881,9 +1007,17 @@ my-pack.kaledge.zip
 | `p7_jc_10` | 常见酸碱物理特性：浓盐酸、浓硫酸与 NaOH | 九年级 | `junior_chem_core` | 课内 |
 | `p7_jc_11` | 复分解反应三大条件与酸碱盐互查 | 九年级 | `junior_chem_core` | 课内 |
 | `p7_jc_12` | 常见气体干燥与除杂先后顺序 | 九年级 | `junior_chem_core` | 课内 |
+| `p8_j9c_01` | 空气中氧气含量测定（红磷）误差分析 | 九年级 | `junior_chem_core` | 课内 |
+| `p8_j9c_02` | 化学式与化合价计算及微观粒子符号规范 | 九年级 | `junior_chem_core` | 课内 |
+| `p8_j9c_03` | 质量守恒定律验证与密闭容器表格题 | 九年级 | `junior_chem_core` | 课内 |
+| `p8_j9c_04` | 溶液配制（NaCl）误差分析与溶解度曲线 | 九年级 | `junior_chem_core` | 课内 |
+| `p8_j9c_05` | 金属活动性顺序应用：滤渣与滤液成分分析 | 九年级 | `junior_chem_core` | 课内 |
+| `p8_j9c_06` | 酸碱盐五大复分解反应条件与除杂原则 | 九年级 | `junior_chem_core` | 课内 |
 | `chem_g10_chemical_bonds` | 离子键、共价键（极性/非极性）与配位键判别 | 高一 | `senior_chem_organic` | 课内 |
 | `chem_g10_periodic_bonds` | 元素周期律、化学键与 VSEPR/晶胞计算（含拓展） | 高一 | `senior_chem_organic` | 课内 |
+| `p8_sc_06` | 石油分馏/裂化/裂解与煤干馏/液化/气化对比 | 高一 | `senior_chem_organic` | 课内 |
 | `p6_ext_chem_green_atom_economy` | 绿色化学“原子经济性”与零废料合成 | 高一 | `senior_chem_reaction` | 拓展 |
+| `p8_sc_05` | 化学反应速率与“等效平衡”判断基础 | 高一 | `senior_chem_reaction` | 课内 |
 | `chem_g10_colloids_tyndall` | 分散系分类与胶体丁达尔效应、渗析电泳 | 高一 | `senior_chem_stoich` | 课内 |
 | `chem_g10_ionic_coexistence` | 高中溶液离子大量共存五大禁区 | 高一 | `senior_chem_stoich` | 课内 |
 | `chem_g10_metals_nonmetals_web` | 高中核心元素化合物转化网（Na·Al·Fe·Cu 与 Cl·S·N） | 高一 | `senior_chem_stoich` | 课内 |
@@ -900,6 +1034,10 @@ my-pack.kaledge.zip
 | `p7_sc_04` | Fe²⁺/Fe³⁺ 转化、检验与防氧化细节 | 高一 | `senior_chem_stoich` | 课内 |
 | `p7_sc_05` | 元素周期律“位-构-性”反常特例盘点 | 高一 | `senior_chem_stoich` | 课内 |
 | `p7_sc_06` | Cl₂、SO₂、NH₃ 实验室制备与干燥除杂 | 高一 | `senior_chem_stoich` | 课内 |
+| `p8_sc_01` | 胶体性质：丁达尔效应、聚沉与电泳陷阱 | 高一 | `senior_chem_stoich` | 课内 |
+| `p8_sc_02` | 氯气漂白机制与次氯酸光照分解 | 高一 | `senior_chem_stoich` | 课内 |
+| `p8_sc_03` | 钠及其氧化物（Na₂O vs Na₂O₂）关键区别 | 高一 | `senior_chem_stoich` | 课内 |
+| `p8_sc_04` | 浓硫酸四大特性与 Cu/C 加热反应细节 | 高一 | `senior_chem_stoich` | 课内 |
 | `chem_g11_crystal_melting_points` | 四大晶体类型（共价·离子·金属·分子）与熔沸点规律 | 高二 | `senior_chem_organic` | 课内 |
 | `chem_g11_hydroxyl_acidity` | 有机化学羟基氢活泼性对比（羧酸 > 碳酸 > 苯酚 > 水 > 乙醇） | 高二 | `senior_chem_organic` | 课内 |
 | `chem_g11_organic_network` | 有机化学官能团转化网与不饱和度计算 | 高二 | `senior_chem_organic` | 课内 |
@@ -909,6 +1047,7 @@ my-pack.kaledge.zip
 | `p6_core_chem_isomers` | 同分异构体系统书写与不饱和度计算 | 高二 | `senior_chem_organic` | 课内 |
 | `p6_core_chem_organic_groups` | 有机官能团特征反应与鉴别速查 | 高二 | `senior_chem_organic` | 课内 |
 | `p7_sc_11` | 有机官能团检验与反应条件全清单 | 高二 | `senior_chem_organic` | 课内 |
+| `p8_sc_11` | 手性碳原子判定与烯烃顺反异构条件 | 高二 | `senior_chem_organic` | 课内 |
 | `chem_g11_activation_energy` | 反应热效应、活化能曲线与催化剂本质（含图解） | 高二 | `senior_chem_reaction` | 课内 |
 | `chem_g11_electrochemistry` | 原电池与电解池工作原理（含盐桥图解） | 高二 | `senior_chem_reaction` | 课内 |
 | `chem_g11_equilibrium_graphs` | 化学平衡图像“先拐先平、定一议二”秒判法（含图解） | 高二 | `senior_chem_reaction` | 课内 |
@@ -929,30 +1068,41 @@ my-pack.kaledge.zip
 | `p7_sc_08` | 三大守恒（电荷/物料/质子守恒）速写规范 | 高二 | `senior_chem_reaction` | 课内 |
 | `p7_sc_09` | 滴定曲线分析与指示剂选择、误差分析 | 高二 | `senior_chem_reaction` | 课内 |
 | `p7_sc_10` | 电化学：隔膜池（阳/阴/质子膜）与电极书写 | 高二 | `senior_chem_reaction` | 课内 |
+| `p8_sc_07` | 水解双水解常见组合与盐溶液 pH 排序口诀 | 高二 | `senior_chem_reaction` | 课内 |
+| `p8_sc_08` | 水的离子积 K_w 与溶液稀释/混合 pH 计算 | 高二 | `senior_chem_reaction` | 课内 |
+| `p8_sc_09` | 金属电化学腐蚀：析氢腐蚀 vs 吸氧腐蚀与防护 | 高二 | `senior_chem_reaction` | 课内 |
 | `uni_chem_gibbs_free_energy` | 吉布斯自由能 ΔG = ΔH - TΔS（化学反应自发方向判据） | 高二 | `senior_chem_reaction` | 拓展 |
 | `uni_chem_nernst_equation` | 能斯特方程与浓差电池（电极电势的浓度效应） | 高二 | `senior_chem_reaction` | 拓展 |
 | `p6_core_chem_crystal_types` | 四大晶体类型熔沸点比较与晶胞均摊计算 | 高二 | `senior_chem_stoich` | 课内 |
 | `p6_core_chem_vsepr_hybrid` | 杂化轨道理论与 VSEPR 分子空间构型 | 高二 | `senior_chem_stoich` | 课内 |
 | `p6_ext_chem_coordination` | 配位键与配合物（银氨、血红素、叶绿素、EDTA） | 高二 | `senior_chem_stoich` | 拓展 |
+| `p8_sc_10` | 核外电子排布规律：能级交错、泡利原理与洪特规则 | 高二 | `senior_chem_stoich` | 课内 |
 | `uni_chem_delocalized_pi` | 离域大 π 键（Π_m^n）与共振结构（选必二结构压轴） | 高二 | `senior_chem_stoich` | 拓展 |
 | `chem_g12_organic_synthesis_strategy` | 高考有机合成路线设计逆推法与官能团保护 | 高三 | `senior_chem_organic` | 课内 |
 | `p6_ext_chem_chirality` | 手性分子、对映异构体与药物左/右旋活性差异 | 高三 | `senior_chem_organic` | 拓展 |
 | `p7_sc_16` | 同分异构体书写：等效氢、酯类与芳香族计数 | 高三 | `senior_chem_organic` | 课内 |
 | `p7_sc_18` | 有机合成路线：保护氨基/酚羟基与增长碳链 | 高三 | `senior_chem_organic` | 拓展 |
+| `p8_sc_17` | 有机反应类型全面归纳与缩聚/加聚单体反推 | 高三 | `senior_chem_organic` | 课内 |
+| `p8_sc_18` | 有机实验：乙酸乙酯制备与饱和 Na₂CO₃ 作用 | 高三 | `senior_chem_organic` | 课内 |
 | `chem_g12_process_flow_strategy` | 高考化学工艺流程与有机同分异构体解题模型 | 高三 | `senior_chem_reaction` | 课内 |
 | `p7_sc_15` | 难溶电解质 K_sp 溶度积与沉淀转化 | 高三 | `senior_chem_reaction` | 课内 |
 | `p7_sc_19` | 盖斯定律反应热计算与速率平衡图像“先拐先平” | 高三 | `senior_chem_reaction` | 课内 |
+| `p8_sc_12` | 电极反应式书写三步模板（酸性/碱性/熔融碳酸盐） | 高三 | `senior_chem_reaction` | 课内 |
+| `p8_sc_13` | 化学平衡“转化率与百分含量”多重平衡图像进阶 | 高三 | `senior_chem_reaction` | 课内 |
+| `p8_sc_14` | 滴定实验进阶：氧化还原滴定（KMnO₄）与返滴定计算 | 高三 | `senior_chem_reaction` | 课内 |
 | `p6_ext_chem_crystal_color` | 过渡金属离子显色原因（d-d 跃迁与晶体场分裂） | 高三 | `senior_chem_stoich` | 拓展 |
 | `p7_sc_12` | 价层电子对互斥（VSEPR）与杂化轨道速算 | 高三 | `senior_chem_stoich` | 课内 |
 | `p7_sc_13` | 晶体类型判断与晶胞均摊法（密度公式） | 高三 | `senior_chem_stoich` | 课内 |
 | `p7_sc_14` | 配合物结构：配体、配位数与 σ/π 键数统计 | 高三 | `senior_chem_stoich` | 课内 |
 | `p7_sc_17` | 工业流程题：浸出、调 pH 除杂与焙烧套路 | 高三 | `senior_chem_stoich` | 课内 |
 | `p7_sc_20` | 化学实验综合：防倒吸、冷凝回流与减压抽滤 | 高三 | `senior_chem_stoich` | 课内 |
+| `p8_sc_15` | 物质结构综合：键能/键长/键角与沸点/溶解度解释模板 | 高三 | `senior_chem_stoich` | 课内 |
+| `p8_sc_16` | 化学实验：定量测定（热重分析 TG / 气量法）规范 | 高三 | `senior_chem_stoich` | 课内 |
 
 </details>
 
 <details>
-<summary><strong>生物（<code>biology</code>）— 85 张卡片</strong></summary>
+<summary><strong>生物（<code>biology</code>）— 118 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -970,6 +1120,12 @@ my-pack.kaledge.zip
 | `p7_jb_07` | 心脏四腔瓣膜与动静脉血判别陷阱 | 七年级 | `junior_bio_core` | 课内 |
 | `p7_jb_08` | 反射弧五结构判定与条件/非条件反射 | 七年级 | `junior_bio_core` | 课内 |
 | `p7_jb_09` | 眼球耳结构与视觉/听觉形成部位 | 七年级 | `junior_bio_core` | 课内 |
+| `p8_j7b_01` | 显微镜使用：放大倍数、物像移动与明暗调节 | 七年级 | `junior_bio_core` | 课内 |
+| `p8_j7b_02` | 动植物细胞结构对比与临时装片滴液差异 | 七年级 | `junior_bio_core` | 课内 |
+| `p8_j7b_03` | 生物体结构层次：植物缺“系统” | 七年级 | `junior_bio_core` | 课内 |
+| `p8_j7b_04` | 种子萌发条件与幼根/叶芽发育对应 | 七年级 | `junior_bio_core` | 课内 |
+| `p8_j7b_05` | 消化系统：三大营养物消化起点与终点产物 | 七年级 | `junior_bio_core` | 课内 |
+| `p8_j7b_06` | 尿液形成：肾小球过滤 vs 肾小管重吸收 | 七年级 | `junior_bio_core` | 课内 |
 | `bio_g8_heredity_evolution` | 基因显隐性、伴性性别决定与达尔文自然选择学说 | 八年级 | `junior_bio_core` | 课内 |
 | `bio_g8_infectious_immunity` | 传染病流行三环节、预防三措施与特异性免疫 | 八年级 | `junior_bio_core` | 课内 |
 | `bio_g8_microbes_symmetry` | 细菌、真菌与病毒结构本质区别 | 八年级 | `junior_bio_core` | 课内 |
@@ -979,6 +1135,15 @@ my-pack.kaledge.zip
 | `p7_jb_13` | 染色体、DNA、基因关系与生男生女概率 | 八年级 | `junior_bio_core` | 课内 |
 | `p7_jb_14` | 植物无性生殖：嫁接、扦插与组织培养 | 八年级 | `junior_bio_core` | 课内 |
 | `p7_jb_15` | 生物多样性保护与急救常识（CPR/出血类型） | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_01` | 鱼/两栖/爬行/鸟/哺乳五大脊椎动物特征对比 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_02` | 节肢动物与线虫/环节/软体无脊椎动物辨析 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_03` | 运动系统：骨、关节与骨骼肌协作关系 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_04` | 细菌 vs 真菌 vs 病毒结构与生殖对比 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_05` | 发酵生活应用：酵母菌/乳酸菌/醋酸菌/霉菌 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_06` | 植物无性生殖：嫁接、扦插、组织培养细节 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_07` | 昆虫完全变态 vs 不完全变态及鸟卵结构 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_08` | 基因控制性状与显隐性判断、生男生女概率 | 八年级 | `junior_bio_core` | 课内 |
+| `p8_j8b_09` | 传染病预防三措施与特异性/非特异性免疫 | 八年级 | `junior_bio_core` | 课内 |
 | `bio_g10_cell_division` | 有丝分裂与减数分裂染色体/DNA变化规律 | 高一 | `senior_bio_cell_genetics` | 课内 |
 | `bio_g10_dna_replication_struct` | DNA 双螺旋结构、碱基计算与半保留复制（含图解） | 高一 | `senior_bio_cell_genetics` | 课内 |
 | `bio_g10_enzyme_atp` | 酶的本质特性、影响因素曲线与 ATP-ADP 循环（含图解） | 高一 | `senior_bio_cell_genetics` | 课内 |
@@ -998,6 +1163,12 @@ my-pack.kaledge.zip
 | `p7_sb_04` | 光合作用突变条件（断光/断 CO₂）物质变化 | 高一 | `senior_bio_cell_genetics` | 课内 |
 | `p7_sb_05` | 有丝分裂 vs 减数分裂图像辨析三步口诀 | 高一 | `senior_bio_cell_genetics` | 课内 |
 | `p7_sb_06` | DNA 复制与转录翻译碱基计算比例 | 高一 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_01` | 细胞器“双层/单层/无膜”与结构功能分类 | 高一 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_02` | 质壁分离与复原实验选材及自动复原条件 | 高一 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_03` | 光合色素提取与层析结果四条带顺序 | 高一 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_04` | 细胞衰老、凋亡与坏死及细胞全能性对比 | 高一 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_05` | 孟德尔“假说—演绎法”每一步精确对应 | 高一 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_06` | 基因突变/基因重组/染色体变异三大可遗传变异区分 | 高一 | `senior_bio_cell_genetics` | 课内 |
 | `uni_bio_michaelis_menten` | 酶促反应米氏方程与竞争/非竞争抑制剂图像辨析 | 高一 | `senior_bio_cell_genetics` | 拓展 |
 | `p6_core_bio_dna_replication` | DNA 双螺旋结构、碱基互补配对与半保留复制计算 | 高二 | `senior_bio_cell_genetics` | 课内 |
 | `p6_core_bio_evolution_hw` | 现代生物进化理论与哈迪-温伯格遗传平衡定律 | 高二 | `senior_bio_cell_genetics` | 课内 |
@@ -1023,6 +1194,11 @@ my-pack.kaledge.zip
 | `p7_sb_09` | 体液调节：血糖、体温与水盐三大平衡通路 | 高二 | `senior_bio_homeostasis` | 课内 |
 | `p7_sb_10` | 免疫调节：特异性免疫细胞识别能力大盘点 | 高二 | `senior_bio_homeostasis` | 课内 |
 | `p7_sb_11` | 生态能量流动：输入总能量与粪便归属 | 高二 | `senior_bio_homeostasis` | 课内 |
+| `p8_sb_07` | 反射弧损伤定位与兴奋传导速度差异 | 高二 | `senior_bio_homeostasis` | 课内 |
+| `p8_sb_08` | 过敏反应、自身免疫病与免疫缺陷病三病区分 | 高二 | `senior_bio_homeostasis` | 课内 |
+| `p8_sb_09` | 其他植物激素协同与拮抗作用速查 | 高二 | `senior_bio_homeostasis` | 课内 |
+| `p8_sb_10` | 群落演替：初生演替 vs 次生演替与标志阶段 | 高二 | `senior_bio_homeostasis` | 课内 |
+| `p8_sb_11` | 生态工程四大基本原理（自生/循环/协调/整体） | 高二 | `senior_bio_homeostasis` | 课内 |
 | `bio_g12_cell_engineering` | 植物组织培养（脱分化/再分化）与动物细胞核移植/胚胎工程 | 高三 | `senior_bio_cell_genetics` | 课内 |
 | `bio_g12_gene_engineering_pcr` | 基因工程工具、PCR 扩增定量与单克隆抗体（选必三） | 高三 | `senior_bio_cell_genetics` | 课内 |
 | `bio_g12_microbiology_fermentation` | 传统发酵技术、微生物纯培养与稀释涂布平板计数 | 高三 | `senior_bio_cell_genetics` | 课内 |
@@ -1038,14 +1214,21 @@ my-pack.kaledge.zip
 | `p7_sb_18` | 动物细胞工程：单克隆抗体两次筛选 | 高三 | `senior_bio_cell_genetics` | 课内 |
 | `p7_sb_19` | 自由组合定律 9:3:3:1 变式与致死计算 | 高三 | `senior_bio_cell_genetics` | 课内 |
 | `p7_sb_20` | 生物实验设计：自变量、因变量与对照原则 | 高三 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_12` | 现代生物进化理论：基因频率计算与物种形成 | 高三 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_13` | 细胞呼吸与光合作用“综合坐标曲线”拐点读图 | 高三 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_14` | 植物细胞工程：植物组织培养 vs 植物体细胞杂交 | 高三 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_15` | 胚胎工程：体外受精、卵裂与胚胎移植细节 | 高三 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_16` | DNA 粗提取与鉴定及琼脂糖凝胶电泳 | 高三 | `senior_bio_cell_genetics` | 课内 |
+| `p8_sb_18` | 基因定位：判断基因在常/X 染色体或同源区段 | 高三 | `senior_bio_cell_genetics` | 课内 |
 | `p6_ext_bio_nernst_membrane` | 膜电位形成机理：钾钠泵与静息电位定量直觉 | 高三 | `senior_bio_homeostasis` | 拓展 |
 | `p7_sb_12` | 植物激素调节：生长素极性运输与双重性 | 高三 | `senior_bio_homeostasis` | 课内 |
 | `p7_sb_13` | 种群数量增长：J 形 vs S 形曲线及 K/2 应用 | 高三 | `senior_bio_homeostasis` | 课内 |
+| `p8_sb_17` | 生态足迹、生物多样性三层次与三大价值区分 | 高三 | `senior_bio_homeostasis` | 课内 |
 
 </details>
 
 <details>
-<summary><strong>历史（<code>history</code>）— 75 张卡片</strong></summary>
+<summary><strong>历史（<code>history</code>）— 110 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -1061,6 +1244,10 @@ my-pack.kaledge.zip
 | `p7_jh_02` | 隋唐大运河、贞观开元与中外交流人物 | 七年级 | `junior_history_core` | 课内 |
 | `p7_jh_03` | 宋元科技、市舶司与《清明上河图》市民文化 | 七年级 | `junior_history_core` | 课内 |
 | `p7_jh_04` | 明清边疆管辖体系全梳理（台·藏·疆·东北） | 七年级 | `junior_history_core` | 课内 |
+| `p8_j7h_01` | 商鞅变法与秦统一六国的制度奠基 | 七年级 | `junior_history_core` | 课内 |
+| `p8_j7h_02` | 丝绸之路开辟路线与西域都护设置意义 | 七年级 | `junior_history_core` | 课内 |
+| `p8_j7h_03` | 隋唐盛世：“大运河”三点四段与“贞观/开元” | 七年级 | `junior_history_core` | 课内 |
+| `p8_j7h_04` | 明清君主专制强化与“闭关锁国”政策影响 | 七年级 | `junior_history_core` | 课内 |
 | `his_p5_liberation_war_campaigns` | 解放战争进程：战略防御 → 战略反攻 → 三大战役 → 渡江战役 | 八年级 | `junior_history_core` | 课内 |
 | `his_p5_long_march_zunyi` | 工农武装割据、红军长征与遵义会议 | 八年级 | `junior_history_core` | 课内 |
 | `his_p5_may_fourth_cpc` | 五四运动与中国共产党诞生及国民革命 | 八年级 | `junior_history_core` | 课内 |
@@ -1070,10 +1257,27 @@ my-pack.kaledge.zip
 | `history_g8_modern_china_timeline` | 中国近代史屈辱与探索双主线（1840–1949） | 八年级 | `junior_history_core` | 课内 |
 | `p7_jh_05` | 中国近代史上关键节点时间轴（1840–1949） | 八年级 | `junior_history_core` | 课内 |
 | `p7_jh_08` | 新中国初期巩固政权与社会主义三大改造 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_01` | 洋务运动、戊戌变法与辛亥革命探索阶梯 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_02` | 五四运动与中国共产党诞生的历史转折 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_03` | 井冈山道路与红军长征、遵义会议 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_04` | 解放战争三大战役与渡江战役时间线 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_05` | 抗美援朝、土地改革与“一五”计划成就 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_06` | “一国两制”实践与港澳回归、海峡两岸交流 | 八年级 | `junior_history_core` | 课内 |
+| `p8_j8h_07` | 新中国科技国防“两弹一星”与航天/农业成就 | 八年级 | `junior_history_core` | 课内 |
 | `history_g9_bourgeois_revolutions` | 英美法早期资产阶级革命与三大纲领文献 | 九年级 | `junior_history_core` | 课内 |
 | `history_g9_industrial_revolutions` | 世界近现代史：两次工业革命与二战后国际格局 | 九年级 | `junior_history_core` | 课内 |
 | `p7_jh_06` | 九年级世界古代史：亚历山大·罗马·拜占庭·日本大化改新 | 九年级 | `junior_history_core` | 课内 |
 | `p7_jh_07` | 九年级二战四大国际会议（开罗·德黑兰·雅尔塔·波茨坦） | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_01` | 四大文明古国成就与古希腊雅典民主实质 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_02` | 西欧中世纪庄园、大学兴起与《罗马民法大全》 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_03` | 新航路开辟（迪亚士/达伽马/哥伦布/麦哲伦） | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_04` | 英法美三国资产阶级革命文献与政体对比 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_05` | 马克思主义诞生（1848《共产党宣言》）与巴黎公社 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_06` | 俄国 1861 改革、日本明治维新与美国内战 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_07` | 一战、凡尔赛—华盛顿体系与二战转折点 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_08` | 俄国十月革命与苏联社会主义建设（两个五年计划） | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_09` | 欧洲联合、日本崛起、万隆会议与非洲独立年 | 九年级 | `junior_history_core` | 课内 |
+| `p8_j9h_10` | 经济全球化（WTO）与世界多极化趋势 | 九年级 | `junior_history_core` | 课内 |
 | `his_p5_age_of_discovery` | 新航路开辟与早期殖民扩张（全球联系的建立） | 高一 | `senior_history_core` | 课内 |
 | `his_p5_cold_war_crises` | 冷战格局的形成、演进与典型危机事件 | 高一 | `senior_history_core` | 课内 |
 | `his_p5_ext_ancient_civilizations` | 世界古代四大河谷文明与大帝国交流 | 高一 | `senior_history_core` | 课内 |
@@ -1100,6 +1304,9 @@ my-pack.kaledge.zip
 | `p7_sh_01` | 春秋战国“礼崩乐坏”与百家争鸣对应关系 | 高一 | `senior_history_core` | 课内 |
 | `p7_sh_02` | 汉武帝大一统措施与唐宋中央官制演变 | 高一 | `senior_history_core` | 课内 |
 | `p7_sh_03` | 宋元经济重心南移完成与市民文化兴起 | 高一 | `senior_history_core` | 课内 |
+| `p8_sh_01` | 秦至清“地方行政制度”演变（郡县→道/州→行省） | 高一 | `senior_history_core` | 课内 |
+| `p8_sh_02` | 儒家思想演变脉络（先秦→汉→宋明→明清之际） | 高一 | `senior_history_core` | 课内 |
+| `p8_sh_03` | 中国近代民族资本主义发展“曲折五阶段” | 高一 | `senior_history_core` | 课内 |
 | `his_p5_decolonization_multipolar` | 二战后世界殖民体系瓦解、冷战终结与全球化挑战 | 高二 | `senior_history_core` | 课内 |
 | `his_p5_ext_ancient_civil_service` | 中国古代选官制度演变：世官→察举→九品中正→科举 | 高二 | `senior_history_core` | 课内 |
 | `his_p5_ext_ancient_tax_evolution` | 中国古代赋税与户籍制度演变总规律 | 高二 | `senior_history_core` | 课内 |
@@ -1113,6 +1320,11 @@ my-pack.kaledge.zip
 | `p7_sh_04` | 古代赋税制度演变：租庸调制→两税法→一条鞭法→摊丁入亩 | 高二 | `senior_history_core` | 课内 |
 | `p7_sh_05` | 近代中国外交与条约体系（不平等→独立自主） | 高二 | `senior_history_core` | 课内 |
 | `p7_sh_06` | 选官制度演变：世官制→察举制→九品中正→科举制 | 高二 | `senior_history_core` | 课内 |
+| `p8_sh_04` | 古代中国货币与世界金融体系（金本位→布雷顿森林→牙买加） | 高二 | `senior_history_core` | 课内 |
+| `p8_sh_05` | 近代西方文官制度建立（英国 1854–1870）与影响 | 高二 | `senior_history_core` | 课内 |
+| `p8_sh_06` | 古代法律体系对比：《唐律疏议》 vs 《十二铜表法》 | 高二 | `senior_history_core` | 课内 |
+| `p8_sh_07` | 中华文化圈辐射与东亚/南亚/美洲文明交流 | 高二 | `senior_history_core` | 课内 |
+| `p8_sh_08` | 新航路开辟后的物种交换与全球贸易网 | 高二 | `senior_history_core` | 课内 |
 | `his_p5_ext_historiography_essay` | 高考历史开放性小论文（观点论证题）满分四步法 | 高三 | `senior_history_core` | 课内 |
 | `history_g12_historiography_methods` | 历史史料实证原则（一手/二手史料 · 孤证不立 · 二重证据法） | 高三 | `senior_history_core` | 拓展 |
 | `p7_sh_07` | 抗日战争：两条战线配合与伟大历史意义 | 高三 | `senior_history_core` | 课内 |
@@ -1122,21 +1334,44 @@ my-pack.kaledge.zip
 | `p7_sh_11` | 两次工业革命对比与资本主义世界市场形成 | 高三 | `senior_history_core` | 课内 |
 | `p7_sh_12` | 罗斯福新政 vs 苏联新经济政策 vs 战时共产主义 | 高三 | `senior_history_core` | 课内 |
 | `p7_sh_13` | 二战后冷战格局、美苏两极与多极化趋势 | 高三 | `senior_history_core` | 课内 |
+| `p8_sh_09` | 近代中国思想解放：师夷长技→维新→三民主义→马克思主义 | 高三 | `senior_history_core` | 课内 |
+| `p8_sh_10` | 中国古代科技四大特点与明清落后西方的原因 | 高三 | `senior_history_core` | 课内 |
+| `p8_sh_11` | 古代农业/手工业经营形态：小农经济与官私手工业 | 高三 | `senior_history_core` | 课内 |
+| `p8_sh_12` | 20 世纪国际关系演进：凡尔赛—华盛顿→雅尔塔→多极化 | 高三 | `senior_history_core` | 课内 |
+| `p8_sh_13` | 二战后西方“福利国家”与凯恩斯主义/新自由主义 | 高三 | `senior_history_core` | 课内 |
+| `p8_sh_14` | 高考历史“小论文（观点论证）”12 分满分框架 | 高三 | `senior_history_core` | 课内 |
 | `uni_his_annales_longue_duree` | 年鉴学派“长时段”史学理论（高考历史大论文降维框架） | 高三 | `senior_history_core` | 拓展 |
 | `uni_his_global_history` | 全球史观与“大分流”理论（中外历史关联题核心视角） | 高三 | `senior_history_core` | 拓展 |
 
 </details>
 
 <details>
-<summary><strong>道法 / 政治（<code>politics</code>）— 51 张卡片</strong></summary>
+<summary><strong>道法 / 政治（<code>politics</code>）— 92 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
 | `pol_p5_primary_rules_teamwork` | 小学道德与法治：规则意识、诚实守信与绿色生活 | 五年级 | `primary_politics_core` | 课内 |
 | `politics_g6_constitution_basics` | 宪法是国家根本法与未成年人保护 | 六年级 | `primary_politics_core` | 课内 |
+| `p8_j7po_01` | 认识自己与做更好的自己（接纳/欣赏/扬长避短） | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_02` | 友谊的特质、澄清与呵护友谊原则 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_03` | 师生交往：教学相长与亦师亦友 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_04` | 敬畏生命、珍视生命与增强生命韧性 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_05` | 青春期情绪与情感：管理情绪与传递正能量 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_06` | 青春有格：“行己有耻”与“止于至善” | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_07` | 个人与集体：集体力量、规则冲突与小团体主义 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_08` | 法律的特征、作用与道德的联系区别 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_09` | 未成年人“六大保护”精准辨析 | 七年级 | `junior_politics_core` | 课内 |
+| `p8_j7po_10` | 依法办事与树立法治意识 | 七年级 | `junior_politics_core` | 课内 |
 | `p7_jpol_01` | 八上道德与法治：亲社会行为、诚信与关爱他人 | 八年级 | `junior_politics_core` | 课内 |
 | `p7_jpol_02` | 八下道法：我国基本经济与政治制度细化 | 八年级 | `junior_politics_core` | 课内 |
 | `p7_jpol_03` | 八下国家机构职权细辨：监察委·法院·检察院·政府 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_01` | 合理利用网络：双刃剑与媒介素养 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_02` | 社会规则：自由与规则关系、改进规则 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_03` | 违法分类：民事/行政/刑事及犯罪三大特征 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_04` | 坚持中国共产党领导与国家一切权力属于人民 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_05` | 公民基本权利与基本义务精准分类 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_06` | 我国国家机构：权力/行政/监察/审判/检察 | 八年级 | `junior_politics_core` | 课内 |
+| `p8_j8po_07` | 自由、平等、公平与正义的价值与守护 | 八年级 | `junior_politics_core` | 课内 |
 | `pol_p5_jr_constitution_rights` | 初中道法：宪法核心价值、国家机构体系与依宪治国 | 八年级 | `junior_politics_core` | 课内 |
 | `pol_p5_jr_morality_law_core` | 初中道法核心专题：情绪调控·网络素养·国家安全·民族团结 | 八年级 | `junior_politics_core` | 课内 |
 | `politics_g8_crime_vs_illegal` | 一般违法行为与犯罪（刑事违法）的本质区别 | 八年级 | `junior_politics_core` | 课内 |
@@ -1144,12 +1379,26 @@ my-pack.kaledge.zip
 | `politics_g8_state_organs` | 我国五大国家机构职权体系辨析 | 八年级 | `junior_politics_core` | 课内 |
 | `p7_jpol_04` | 九上道法：民主形式、法治政府与文化自信 | 九年级 | `junior_politics_core` | 课内 |
 | `p7_jpol_05` | 九下道法：和平与发展时代主题与人类命运共同体 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_01` | 我国现阶段主要矛盾与改革开放地位 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_02` | 建设创新型国家：科技第一生产力与人才/教育地位 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_03` | 全过程人民民主：两大形式与五种民主实践 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_04` | 厉行法治与依法治国“十六字方针” | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_05` | 中华文化、民族精神与社会主义核心价值观 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_06` | 美丽中国：人与自然和谐共生与两山理论 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_07` | 民族团结与“一个中国原则”是两岸关系政治基础 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_08` | 中国梦“两个一百年”与“四个自信” | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_09` | 世界舞台上的中国：负责任大国与共商共建共享 | 九年级 | `junior_politics_core` | 课内 |
+| `p8_j9po_10` | 青少年职业规划与终生学习、敬业精神 | 九年级 | `junior_politics_core` | 课内 |
 | `pol_p5_jr_reform_opening_dream` | 初中九年级道法：改革开放、民主法治、文明家园与民族复兴 | 九年级 | `junior_politics_core` | 课内 |
 | `politics_g9_innovation_green` | 九年级道法核心国策：创新驱动、科教兴国与绿色发展 | 九年级 | `junior_politics_core` | 课内 |
 | `p7_spo_01` | 两个“毫不动摇”：公有制主体与非公经济地位 | 高一 | `senior_politics_core` | 课内 |
 | `p7_spo_02` | 市场调节“三大弊端”与宏观调控“财政 vs 货币” | 高一 | `senior_politics_core` | 课内 |
 | `p7_spo_03` | 收入分配三层次：初次/再分配/第三次分配 | 高一 | `senior_politics_core` | 课内 |
 | `p7_spo_04` | 我国根本政治制度与基本政治制度精确区分 | 高一 | `senior_politics_core` | 课内 |
+| `p8_spo_01` | 新时代“高质量发展”与新发展理念（五理念精准配对） | 高一 | `senior_politics_core` | 课内 |
+| `p8_spo_02` | 社会保障体系“四支柱”区分（保险/救助/福利/优抚） | 高一 | `senior_politics_core` | 课内 |
+| `p8_spo_03` | 中国共产党执政方式：科学/民主/依法执政 | 高一 | `senior_politics_core` | 课内 |
+| `p8_spo_04` | 全面依法治国“总目标”与四大主体联动（法治国家/政府/社会） | 高一 | `senior_politics_core` | 课内 |
 | `pol_p5_cpc_leadership_nature` | 中国共产党的性质、宗旨、执政理念与执政方式 | 高一 | `senior_politics_core` | 课内 |
 | `pol_p5_ext_income_distribution` | 我国个人收入分配与社会保障体系（三次分配） | 高一 | `senior_politics_core` | 课内 |
 | `pol_p5_new_development_concepts` | 新发展理念与高质量发展体系 | 高一 | `senior_politics_core` | 课内 |
@@ -1164,6 +1413,12 @@ my-pack.kaledge.zip
 | `p7_spo_06` | 认识论：真理三大特性与实践是检验唯一标准 | 高二 | `senior_politics_core` | 课内 |
 | `p7_spo_07` | 文化传承与创新：民族文化/外来文化/革命文化 | 高二 | `senior_politics_core` | 课内 |
 | `p7_spo_08` | 当代国际政治：国家利益、联合国与多边主义 | 高二 | `senior_politics_core` | 课内 |
+| `p8_spo_05` | 哲学两大基本派别（唯物 vs 唯心）与四大具体形态 | 高二 | `senior_politics_core` | 课内 |
+| `p8_spo_06` | 唯物辩证法：联系观与整体/部分系统优化 | 高二 | `senior_politics_core` | 课内 |
+| `p8_spo_07` | 唯物辩证法：发展观（量变质变、前进性与曲折性） | 高二 | `senior_politics_core` | 课内 |
+| `p8_spo_08` | 历史唯物主义：社会存在与社会意识、人民群众地位 | 高二 | `senior_politics_core` | 课内 |
+| `p8_spo_09` | 国际政治：国家政体与政党/利益集团类型 | 高二 | `senior_politics_core` | 课内 |
+| `p8_spo_10` | 经济全球化：跨国公司、贸易顺差与“引进来/走出去” | 高二 | `senior_politics_core` | 课内 |
 | `pol_p5_ext_culture_innovation` | 必修四文化板块：文化功能、民族精神与文化强国建设 | 高二 | `senior_politics_core` | 课内 |
 | `pol_p5_historical_materialism_values` | 唯物史观与人生价值：社会基本矛盾、群众史观与价值观导向 | 高二 | `senior_politics_core` | 课内 |
 | `pol_p5_materialism_dialectics` | 马克思主义哲学：唯物论与唯物辩证法核心原理 | 高二 | `senior_politics_core` | 课内 |
@@ -1174,6 +1429,10 @@ my-pack.kaledge.zip
 | `p7_spo_10` | 法律与生活：合同效力、违约金与定金罚则 | 高三 | `senior_politics_core` | 课内 |
 | `p7_spo_11` | 逻辑与思维：三段论四条规则与换位推理 | 高三 | `senior_politics_core` | 课内 |
 | `p7_spo_12` | 逻辑与思维：归纳推理（求同/求异/共变法）与辩证思维 | 高三 | `senior_politics_core` | 课内 |
+| `p8_spo_11` | 法律与生活：民事财产权（用益物权 vs 担保物权） | 高三 | `senior_politics_core` | 课内 |
+| `p8_spo_12` | 法律与生活：夫妻财产（共同 vs 个人）与法定继承顺序 | 高三 | `senior_politics_core` | 课内 |
+| `p8_spo_13` | 法律与生活：诉讼举证责任倒置与管辖法院原则 | 高三 | `senior_politics_core` | 课内 |
+| `p8_spo_14` | 逻辑与思维：必要/充分假言推理与联言/选言规则 | 高三 | `senior_politics_core` | 课内 |
 | `pol_p5_civil_law_contracts` | 选必二《法律与生活》：民事权利、合同、婚姻继承与劳动维权 | 高三 | `senior_politics_core` | 课内 |
 | `pol_p5_ext_dialectical_thinking` | 选必三：辩证思维与创新思维（发散·聚合·逆向·超前） | 高三 | `senior_politics_core` | 课内 |
 | `pol_p5_family_labor_law` | 《法律与生活》高频专题：婚姻家庭、劳动合同与消费者维权 | 高三 | `senior_politics_core` | 课内 |
@@ -1187,7 +1446,7 @@ my-pack.kaledge.zip
 </details>
 
 <details>
-<summary><strong>地理（<code>geography</code>）— 62 张卡片</strong></summary>
+<summary><strong>地理（<code>geography</code>）— 89 张卡片</strong></summary>
 
 | 卡片 ID | 标题 | 年级 | 大类 ID | 属性 |
 | --- | --- | --- | --- | --- |
@@ -1202,6 +1461,11 @@ my-pack.kaledge.zip
 | `p7_jg_03` | 气温时空变化规律与影响气候三大主因 | 七年级 | `junior_geo_core` | 课内 |
 | `p7_jg_04` | 世界人口、三大人种、六大语言与三大宗教 | 七年级 | `junior_geo_core` | 课内 |
 | `p7_jg_05` | 世界主要大国地理特征速览（日·俄·印·澳·美·巴） | 七年级 | `junior_geo_core` | 课内 |
+| `p8_j7g_01` | 地球自转与公转产生的地理现象对比 | 七年级 | `junior_geo_core` | 课内 |
+| `p8_j7g_02` | 经纬网定位与东西半球/南北半球划分 | 七年级 | `junior_geo_core` | 课内 |
+| `p8_j7g_03` | 板块构造学说：六大板块与红海/地中海/喜马拉雅 | 七年级 | `junior_geo_core` | 课内 |
+| `p8_j7g_04` | 亚洲自然环境：“中间高四周低”与放射状河流 | 七年级 | `junior_geo_core` | 课内 |
+| `p8_j7g_05` | 世界典型区域定位：东南亚/中东/欧洲西部/撒哈拉以南非洲 | 七年级 | `junior_geo_core` | 课内 |
 | `geo_g8_china_four_regions` | 中国四大地理区域划分与主导界线（含图解） | 八年级 | `junior_geo_core` | 课内 |
 | `geo_g8_yangtze_yellow_river` | 长江与黄河水文特征、水能开发与生态治理对比 | 八年级 | `junior_geo_core` | 课内 |
 | `geo_p5_china_terrain_monsoon` | 中国三级阶梯地形、季风气候与自然灾害分布 | 八年级 | `junior_geo_core` | 课内 |
@@ -1210,6 +1474,14 @@ my-pack.kaledge.zip
 | `p7_jg_07` | 中国水资源时空分布不均与土地利用类型 | 八年级 | `junior_geo_core` | 课内 |
 | `p7_jg_08` | 长江与黄河各河段特征、病害与治理细分 | 八年级 | `junior_geo_core` | 课内 |
 | `p7_jg_09` | 中国四大地理区域特征与主导分界线细化 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_01` | 我国三级阶梯分界线与地形区归属速查 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_02` | 我国季风区与非季风区分界线及雨带推移 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_03` | 长江“水能宝库/黄金水道”与黄河“地上河”治理 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_04` | 我国主要铁路干线“五纵三横”与交通枢纽 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_05` | 北方地区：东北三省“白山黑水”与黄土高原 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_06` | 南方地区：长三角/珠三角与港澳“前店后厂” | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_07` | 西北地区：干旱气候成因、塔里木盆地与西气东输 | 八年级 | `junior_geo_core` | 课内 |
+| `p8_j8g_08` | 青藏地区：高寒农牧业、三江源“中华水塔” | 八年级 | `junior_geo_core` | 课内 |
 | `geo_g10_atmosphere_currents` | 三圈环流、洋流分布与工农业区位分析模型 | 高一 | `senior_geo_core` | 课内 |
 | `geo_g10_greenhouse_radiation` | 大气受热过程、温室效应与热力环流（含图解） | 高一 | `senior_geo_core` | 课内 |
 | `geo_g10_ocean_currents` | 全球大洋表层洋流分布规律（北顺南逆）及地理影响 | 高一 | `senior_geo_core` | 课内 |
@@ -1231,6 +1503,10 @@ my-pack.kaledge.zip
 | `geo_p5_weather_systems` | 常见天气系统：冷锋、暖锋、准静止锋与气旋/反气旋 | 高一 | `senior_geo_core` | 课内 |
 | `p7_sg_01` | 热力环流、海陆风/山谷风与热岛效应细节 | 高一 | `senior_geo_core` | 课内 |
 | `p7_sg_02` | 海水性质（温度/盐度/密度）与表层洋流影响 | 高一 | `senior_geo_core` | 课内 |
+| `p8_sg_01` | 世界主要气候类型成因、特征与非地带性分布 | 高一 | `senior_geo_core` | 课内 |
+| `p8_sg_02` | 地质作用：内力（褶皱/断层）与外力（流水/风力/冰川） | 高一 | `senior_geo_core` | 课内 |
+| `p8_sg_03` | 水循环环节、人类干预影响与水量平衡分析 | 高一 | `senior_geo_core` | 课内 |
+| `p8_sg_04` | 大气受热过程：“太阳暖大地→大地暖大气→大气还大地” | 高一 | `senior_geo_core` | 课内 |
 | `uni_geo_geostrophic_wind` | 大气动力学基础：水平气压梯度力、地转风与高空急流 | 高一 | `senior_geo_core` | 拓展 |
 | `geo_g11_landforms_urbanization` | 内外力地貌演化、岩石圈物质循环与城市化/产业转移 | 高二 | `senior_geo_core` | 课内 |
 | `geo_p5_desertification_loess` | 中国两大生态治理专题：西北荒漠化与黄土高原水土流失 | 高二 | `senior_geo_core` | 课内 |
@@ -1242,6 +1518,10 @@ my-pack.kaledge.zip
 | `p7_sg_04` | 锋面气旋判读与冷暖锋雨区位置 | 高二 | `senior_geo_core` | 课内 |
 | `p7_sg_05` | 自然带地域分异规律与雪线/林线高度判定 | 高二 | `senior_geo_core` | 课内 |
 | `p7_sg_06` | 河流水文特征 vs 水系特征答题模板 | 高二 | `senior_geo_core` | 课内 |
+| `p8_sg_05` | 人口迁移推拉理论、人口老龄化与资源环境承载力 | 高二 | `senior_geo_core` | 课内 |
+| `p8_sg_06` | 时区换算与国际日期变更线（东加西减） | 高二 | `senior_geo_core` | 课内 |
+| `p8_sg_07` | 气压带风带季节移动与“三圈环流”气候对应 | 高二 | `senior_geo_core` | 课内 |
+| `p8_sg_08` | 土壤形成五大因素与植被/动物对环境适应 | 高二 | `senior_geo_core` | 课内 |
 | `uni_geo_central_place_weber` | 人文地理三大经典区位论：杜能农业圈 · 韦伯工业论 · 克里斯泰勒中心地理论 | 高二 | `senior_geo_core` | 拓展 |
 | `geo_g12_regional_ecology` | 荒漠化、水土流失成因与流域综合开发治理（人文区域） | 高三 | `senior_geo_core` | 课内 |
 | `geo_p5_ext_carbon_neutrality_resources` | 国家资源安全、能源转型与“双碳”目标地理分析 | 高三 | `senior_geo_core` | 课内 |
@@ -1253,6 +1533,12 @@ my-pack.kaledge.zip
 | `p7_sg_11` | 等值线图“大于大、小于小”与弯曲判读通法 | 高三 | `senior_geo_core` | 课内 |
 | `p7_sg_12` | 生态脆弱区治理：荒漠化、水土流失与湿地保护 | 高三 | `senior_geo_core` | 课内 |
 | `p7_sg_13` | “3S”地理信息技术精准辨析（RS/GIS/GNSS） | 高三 | `senior_geo_core` | 课内 |
+| `p8_sg_09` | 资源枯竭型城市转型与区域产业结构升级 | 高三 | `senior_geo_core` | 课内 |
+| `p8_sg_10` | 资源跨区域调配（南水北调/西电东送/西气东输）评价 | 高三 | `senior_geo_core` | 课内 |
+| `p8_sg_11` | 海洋空间资源与国家海洋权益（领海/专属经济区） | 高三 | `senior_geo_core` | 课内 |
+| `p8_sg_12` | 国家粮食安全：“藏粮于地、藏粮于技”与耕地红线 | 高三 | `senior_geo_core` | 课内 |
+| `p8_sg_13` | “碳达峰、碳中和”与新能源布局区位因素 | 高三 | `senior_geo_core` | 课内 |
+| `p8_sg_14` | 高考地理综合大题“要素拆分+因果链条”答题法 | 高三 | `senior_geo_core` | 课内 |
 
 </details>
 
